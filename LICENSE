@@ -1,0 +1,99 @@
+Dev Personal Public License
+Version 1.0 · Effective date: December 13, 2026
+Copyright (c)
+2026
+Dev Borah (Bitupan Borah).
+All rights reserved.
+Licensor:
+Dev Borah
+Developer identities:
+dev
+/
+bitzzdev
+/
+bitzzzdev
+Official website:
+https://bitz.is-a.dev/
+1. Definitions
+For the purposes of this license:
+Software:
+The original software, source code, binaries, documentation and associated materials distributed under this license.
+Licensor:
+Dev Borah, also known as Bitupan Borah, operating under the developer identities listed above.
+Licensee:
+Any individual or legal entity exercising permissions granted under this license.
+Modification:
+Any alteration, extension, adaptation, translation, or derivative work based on the Software.
+Private Use:
+Use of the Software solely within a private, internal, non-public context (for example: personal devices, private repositories, internal tooling, or local development — anything not made available to the public).
+Public Use / Distribution:
+Making the Software, or a modified or derivative version, available to the public in any form, including public repositories, public websites, published packages, or distributed binaries.
+Commercial Use:
+Any use primarily associated with business operations, commercial advantage, monetary compensation, or revenue-generating activities, including internal business deployment, integration into commercial products or services, SaaS, or selling the Software.
+Public Repository:
+Any source-code repository (e.g. GitHub, GitLab) that is publicly accessible.
+2. Private Use Grant (Credit-Free)
+The Licensor grants individuals a worldwide, non-exclusive, royalty-free permission to:
+Use and execute the Software for Private Use.
+Study and inspect its source code.
+Modify and customize the Software.
+Create derivative works for Private Use.
+Use the Software for personal, educational, and research purposes.
+These permissions apply exclusively to Private Use. For Private Use:
+No attribution or credit is required.
+Contribution is appreciated but not required.
+You may keep modifications private and are not obligated to share them.
+3. Public Distribution & Forking (Credit Required)
+If you publicly distribute, publish, fork, or make available the Software or a modified version, you must:
+Preserve the original copyright and license notices.
+Include a copy of this license with every public distribution.
+Clearly document significant modifications and their authors.
+Not misrepresent original authorship or claim ownership of the original Software.
+Appropriately credit the original project in accompanying documentation or a visible, easy-to-find location (such as a README, NOTICE file, or distribution documentation).
+Required public attribution:
+Originally developed by Dev Borah (bitzzdev).
+Official website:
+https://bitz.is-a.dev/
+Attribution in a graphical user interface, application splash screen, or runtime output is not required.
+4. Public Repository Requirement
+If the Software, or a modified or derivative version, is used in a publicly accessible repository, the repository must include a visible, easy-to-find contribution credit in its README (or equivalent documentation), for example:
+Originally developed by Dev Borah (bitzzdev).
+Official website:
+https://bitz.is-a.dev/
+This credit applies to any public repository that incorporates, forks, or depends on the Software, regardless of whether the use is commercial or non-commercial.
+5. Commercial Use (Paid License Required)
+Commercial Use is strictly prohibited without a separate paid commercial license obtained from the Licensor.
+Commercial Use includes, without limitation:
+Use within commercial organizations or business operations.
+Internal business deployment, including employee or enterprise usage.
+Integration into commercial applications or products.
+Incorporation into paid services or SaaS platforms.
+Use in revenue-generating infrastructure or services.
+Selling, sublicensing, or commercially distributing the Software or modified versions.
+Providing paid functionality or services that depend on the Software.
+A commercial license must be obtained before commencing Commercial Use. Commercial licensing is subject to separate pricing, duration, usage limits, deployment rights, and contractual conditions. Possession of a free private license does not grant commercial rights.
+6. Restrictions
+Without separate written authorization, Licensees may not:
+Exercise Commercial Use rights.
+Remove or misrepresent original copyright notices.
+Claim ownership of the original Software.
+Distribute the original Software commercially.
+Circumvent the commercial licensing requirements.
+Imply sponsorship, endorsement, or affiliation with the Licensor.
+Nothing in this section restricts permitted Private Use or the credited Public Distribution described above.
+7. Intellectual Property and Ownership
+The Licensor retains ownership of the original Software and associated intellectual property rights. This license does not transfer ownership of the original Software to any Licensee. Third-party contributions and modifications remain subject to their respective ownership rights; however, any distribution containing the original Software remains subject to the applicable requirements of this license.
+8. Third-Party Components
+Third-party libraries, dependencies, assets, fonts, frameworks, and other incorporated materials may be governed by separate licenses. Their respective licenses take precedence over this license with respect to those third-party materials. This license does not claim ownership of third-party intellectual property.
+9. Termination
+Permissions granted under this license automatically terminate upon a material violation of its terms, subject to applicable law. Upon termination, the Licensee must cease activities that are no longer authorized. Permissions may be reinstated through written authorization from the Licensor.
+10. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+11. Commercial Licensing and Permissions
+For commercial licensing, extended permissions, partnerships, or licensing inquiries:
+Licensor:
+Dev Borah (bitzzdev)
+Website:
+https://bitz.is-a.dev/
+Commercial permissions must be explicitly granted by the Licensor in writing.

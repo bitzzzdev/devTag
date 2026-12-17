@@ -1,0 +1,33 @@
+[products.quickshelf]
+repository = "XEHhq/quickShelf"
+revision = "2590e026057192c35d7b7c1dce2bc01906154d06"
+builder = "cargo"
+license = "LICENSE"
+attribution = "QuickShelf by Dev Borah (bitzzdev), https://github.com/bitzzdev/quickShelf"
+
+[[products.quickshelf.binaries]]
+manifest = "Cargo.toml"
+binary = "quick-shelf"
+asset = "quick-shelf-x86_64-unknown-linux-gnu"
+
+[products.devdots]
+repository = "XEHhq/DEVdots"
+revision = "0845cd04961d32060a3f25602e24c55216d2342a"
+builder = "cargo"
+license = "LICENSE"
+attribution = "DEVdots by XEH, https://github.com/XEHhq"
+
+[[products.devdots.checkouts]]
+repository = "XEHhq/quickShelf"
+revision = "2590e026057192c35d7b7c1dce2bc01906154d06"
+path = "quickShell"
+
+[[products.devdots.binaries]]
+manifest = "apps/config-screen/Cargo.toml"
+binary = "config-screen"
+asset = "devdots-config-screen-x86_64-unknown-linux-gnu"
+
+[[products.devdots.binaries]]
+manifest = "apps/image-shelf/Cargo.toml"
+binary = "image-shelf"
+asset = "devdots-image-shelf-x86_64-unknown-linux-gnu"
