@@ -156,7 +156,7 @@ def publish(args, product, output):
         run(
             "oras", "push", reference,
             "--annotation", f"{REVISION}={revision}",
-            "--annotation", f"{SOURCE}=https://github.com/{args.owner}/release-platform",
+            "--annotation", f"{SOURCE}=https://github.com/{args.repository}",
             "--annotation", f"{DEPENDENCIES}={checkouts}",
             "--annotation", f"org.opencontainers.image.description={product['attribution']}",
             *(f"{item.name}:application/octet-stream" for item in sorted(output.iterdir())),
@@ -179,6 +179,7 @@ def main():
     parser.add_argument("--owner", choices=("xehhq", "bitzzzdev"))
     parser.add_argument("--channel", choices=("dev", "pre-prod", "prod"))
     parser.add_argument("--actor")
+    parser.add_argument("--repository", default=os.environ.get("GITHUB_REPOSITORY"))
     args = parser.parse_args()
     try:
         with (ROOT / "products.toml").open("rb") as file:
@@ -194,8 +195,11 @@ def main():
             parser.error("select a product from products.toml")
         if args.command == "build" and args.output is None:
             parser.error("build requires --output")
-        if args.command == "publish" and not all((args.owner, args.channel, args.actor)):
-            parser.error("publish requires --owner, --channel and --actor")
+        if args.command == "publish":
+            if not all((args.owner, args.channel, args.actor, args.repository)):
+                parser.error("publish requires --owner, --channel, --actor and the catalog --repository")
+            if not REPOSITORY.fullmatch(args.repository) or args.repository.split("/")[0].lower() != args.owner:
+                parser.error("catalog repository must belong to the publishing owner")
         product = products[args.product]
         if args.command == "build":
             with tempfile.TemporaryDirectory() as temp:

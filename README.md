@@ -1,6 +1,6 @@
-# XEH Release Platform
+# devTag
 
-A GitHub catalog and binary distribution for XEH products. Git tracks the catalog, build instructions and pinned source commits. GitHub Container Registry stores the binaries, licenses and their SHA-256 digests. Downloads use the OCI Distribution API over HTTPS and require no GitHub account when packages are public.
+A GitHub catalog and binary distribution for XEH products. GitHub runs the publisher, and GitLab mirrors the catalog source. Git tracks the catalog, build instructions and pinned source commits. GitHub Container Registry stores the binaries, licenses and their SHA-256 digests. Downloads use the OCI Distribution API over HTTPS and require no GitHub account when packages are public.
 
 | Product | Registry package | Contents |
 | --- | --- | --- |
